@@ -23,7 +23,15 @@ public class Average {
                 sumEven += i;
             }
         }
-        System.out.println("Среднее арифметическое чисел: " + (double) sum / quantity);
-        System.out.println("Среднее арифметическое чётных чисел: " + (double) sumEven / quantityEven);
+        if (quantity > 0) {
+            System.out.println("Среднее арифметическое чисел: " + (double) sum / quantity);
+        } else {
+            System.out.println("Диапазон пуст, среднее арифметическое не вычислено.");
+        }
+        if (quantityEven > 0) {
+            System.out.println("Среднее арифметическое чётных чисел: " + (double) sumEven / quantityEven);
+        } else {
+            System.out.println("Чётных чисел в диапазоне нет.");
+        }
     }
 }
